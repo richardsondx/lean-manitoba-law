@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640">
+  <title>Lean Manitoba Law, social banner</title>
+  <!-- Text banner. The flag of Manitoba as drawn on Wikimedia Commons
+       (File:Flag of Manitoba.svg) is public domain (released by its
+       author, James Leigh), but its file bytes were not retrievable
+       in this run, so no flag is drawn here rather than an invented
+       one. -->
+  <rect x="0" y="0" width="1280" height="640" fill="#FFFFFF"/>
+  <rect x="70" y="182" width="520" height="260" fill="#C8102E"/>
+  <text x="330" y="345" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="120" font-weight="bold" fill="#FFFFFF">MB</text>
+  <rect x="70" y="182" width="520" height="260" fill="none" stroke="#CCCCCC"/>
+  <text x="640" y="285" font-family="Helvetica, Arial, sans-serif" font-size="62" font-weight="bold" fill="#1A1A1A">Lean Manitoba Law</text>
+  <text x="642" y="345" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#444444">Le droit manitobain en Lean</text>
+  <text x="642" y="400" font-family="Helvetica, Arial, sans-serif" font-size="23" fill="#666666">Manitoba statutes and regulations,</text>
+  <text x="642" y="432" font-family="Helvetica, Arial, sans-serif" font-size="23" fill="#666666">checked by the Lean kernel</text>
+</svg>

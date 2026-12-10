@@ -1,0 +1,91 @@
+{
+ "caseClass": "3. Lead-in list (instrument named once, bare items follow)",
+ "scope": "Complete for the citing provision s.242.3(3) in both languages.",
+ "group": "bilingual-statutes",
+ "alias": "statute/H60",
+ "instrument": "The Highway Traffic Act, C.C.S.M. c. H60",
+ "sourceDocument": "src-data/docs/acts/h060.php (read from the fetcher's sample download of the same URL before the acts cache reached H)",
+ "citingProvision": "s. 242.3(3)",
+ "verbatimTextEn": "242.3(3) A motor vehicle is liable to be forfeited ... if (a) the offence is committed ... under one or more of the following provisions of the Criminal Code: (i) subsection 320.13(1) (dangerous operation), (ii) paragraph 320.14(1)(a), (b), (c) or (d) (operation while impaired), (iii) subsection 320.15(1) (failure or refusal to comply with demand), (iv) section 320.16 (failure to stop after accident), (v) section 320.17 (flight from peace officer), (vi) subsection 320.18(1) (operation while prohibited); ...",
+ "sectionsEn": [
+  {
+   "context": "body",
+   "label": "242.3",
+   "subdivisions": 88,
+   "definedTerms": []
+  }
+ ],
+ "sectionsFr": [
+  {
+   "context": "body",
+   "label": "242.3",
+   "subdivisions": 86,
+   "definedTerms": []
+  }
+ ],
+ "referencesEn": [
+  {
+   "site": "body:242.3",
+   "kind": "external",
+   "name": "Criminal Code"
+  },
+  {
+   "site": "body:242.3",
+   "kind": "external",
+   "name": "Criminal Code"
+  },
+  {
+   "site": "body:242.3",
+   "kind": "external",
+   "name": "Criminal Code"
+  },
+  {
+   "site": "body:242.3",
+   "kind": "external",
+   "name": "Criminal Code"
+  },
+  {
+   "site": "body:242.3",
+   "kind": "external",
+   "name": "Criminal Code"
+  },
+  {
+   "site": "body:242.3",
+   "kind": "external",
+   "name": "Criminal Code"
+  }
+ ],
+ "referencesFr": [
+  {
+   "site": "body:242.3",
+   "kind": "external",
+   "name": "Code criminel"
+  },
+  {
+   "site": "body:242.3",
+   "kind": "external",
+   "name": "Code criminel"
+  },
+  {
+   "site": "body:242.3",
+   "kind": "external",
+   "name": "Code criminel"
+  },
+  {
+   "site": "body:242.3",
+   "kind": "external",
+   "name": "Code criminel"
+  },
+  {
+   "site": "body:242.3",
+   "kind": "external",
+   "name": "Code criminel"
+  },
+  {
+   "site": "body:242.3",
+   "kind": "external",
+   "name": "Code criminel"
+  }
+ ],
+ "notes": "Hand-written from the raw bilingual HTML. The lead-in 'the following provisions of the Criminal Code:' / 'des dispositions du Code criminel qui suivent:' names the instrument once; the six lettered items that follow are bare ('subsection 320.13(1)', 'section 320.16', ...) and are all external to the Criminal Code (Canada), none internal to the Highway Traffic Act. Recorded once per distinct provision cited: 320.13, 320.14, 320.15, 320.16, 320.17, 320.18. Item (ii) cites paragraph 320.14(1)(a), (b), (c) or (d): four paragraphs of the one provision 320.14(1), recorded as one record for provision 320.14 (the letters are subdivisions of the cited provision, not separate provisions). Clause (b) of s.242.3(3) refers back to 'clause (a)', 'subsection (2)' and 'this subsection' with no section number: not recorded. Section subdivision count is for the whole of s.242.3 (all its subsection rows), counted from the indented clause blocks: EN 88, FR 86 (the French row 242.3(25.1) prints no indented blocks where the English prints 2; verified in both columns; the counts in this sentence were corrected Dec 10, 2026, see golden/README.md). The same lead-in form recurs at s.264(1) (definitions 'Category A offence' / 'Category B offence'), read but not written up as a second file."
+}

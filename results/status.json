@@ -1,0 +1,17 @@
+{
+  "jurisdiction": "manitoba",
+  "repo": "lean-manitoba-law",
+  "claim_issue": {
+    "repo": "richardsondx/lean-canadian-law",
+    "number": 31
+  },
+  "build_state": "complete",
+  "lean_version": "4.23.0",
+  "lake_version": "5.0.0",
+  "counts_file": "results/counts.json",
+  "shards": 44,
+  "build_result": "44 PASS, 0 FAIL",
+  "verifier_verdict": "PASS WITH FINDINGS",
+  "judge_verdict": "COMPLETE WITH NOTES",
+  "updated_at": "2026-12-10T17:00:15Z"
+}

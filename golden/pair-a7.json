@@ -1,0 +1,166 @@
+{
+ "group": "bilingual-statutes",
+ "alias": "statute/A7",
+ "instrument": "The Age of Majority Act, C.C.S.M. c. A7",
+ "sourceDocument": "src-data/docs/acts/a007.php (single bilingual page; English in div.regcol-e, French in div.regcol-f)",
+ "sectionsEn": [
+  {
+   "context": "body",
+   "label": "1",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "2",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "3",
+   "subdivisions": 2,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "4",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "5",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "6",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "7",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "8",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "9",
+   "subdivisions": 0,
+   "definedTerms": []
+  }
+ ],
+ "sectionsFr": [
+  {
+   "context": "body",
+   "label": "1",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "2",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "3",
+   "subdivisions": 2,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "4",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "5",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "6",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "7",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "8",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "9",
+   "subdivisions": 0,
+   "definedTerms": []
+  }
+ ],
+ "referencesEn": [
+  {
+   "site": "body:2",
+   "kind": "internal",
+   "target": "1"
+  },
+  {
+   "site": "body:3",
+   "kind": "internal",
+   "target": "1"
+  },
+  {
+   "site": "body:6",
+   "kind": "internal",
+   "target": "3"
+  },
+  {
+   "site": "body:9",
+   "kind": "internal",
+   "target": "3"
+  }
+ ],
+ "referencesFr": [
+  {
+   "site": "body:2",
+   "kind": "internal",
+   "target": "1"
+  },
+  {
+   "site": "body:3",
+   "kind": "internal",
+   "target": "1"
+  },
+  {
+   "site": "body:6",
+   "kind": "internal",
+   "target": "3"
+  },
+  {
+   "site": "body:9",
+   "kind": "internal",
+   "target": "3"
+  }
+ ],
+ "pairExpectation": {
+  "differing": []
+ },
+ "notes": "Hand-written from the raw bilingual HTML, read row by row (div.regrow ids 1, 2, 3, 3(2), 4, 4(2), 5, 6, 6(2), 7, 7(2), 8, 9). Manitoba prints one row per subsection, so a section's subdivisions are its indented clause blocks (class ind1/ind2) across all its rows: only s.3 has any, clauses (a) and (b) of s.3(1), in both languages. References, identical in both languages: s.2 'Section 1 applies' / 'L'article 1 s'applique' -> internal 1; s.3(1) 'section 1 applies' / 'l'article 1 s'applique' -> internal 1; s.6(1) 'expressions referred to in subsection 3(1)' / 'expressions visées au paragraphe 3(1)' -> internal 3; s.9 'not affected by section 3' / 'n'est pas visée à l'article 3' -> internal 3. Not recorded (no section number): 'subsection (1)' in ss.3(2) and 6(2), 'this section' / 'le présent article', 'this Act' mentions, and the generic references to Acts of the Legislature and Acts of Parliament in ss.4, 7(2) and 9 (no instrument named, no number). Printed surprise: the English heading of s.7(2) reads 'Application of section' while the French heading reads 'Application du présent article'; headings are not section identity, so the pair still matches exactly. The enacting clause row (HER MAJESTY...) and the table of contents row carry no sections and no references."
+}

@@ -1,0 +1,545 @@
+{
+ "caseClass": "4. Defined name ('Act' defined as The Adoption Act)",
+ "scope": "Complete for the listed citing sections of M.R. 19/99 in both languages: every numbered reference in ss.1, 5, 6, 7, 8, 15, 16, 18, 21, 22, 26, 27, 31 and 32 is listed.",
+ "group": "bilingual-regulations",
+ "alias": "regulation/19-99",
+ "instrument": "Adoption Regulation, M.R. 19/99",
+ "sourceDocument": "src-data/docs/regs/019-99.php (read from the fetcher's sample download of the same URL)",
+ "sectionsEn": [
+  {
+   "context": "body",
+   "label": "1",
+   "subdivisions": 13,
+   "definedTerms": [
+    "Act",
+    "adoption record",
+    "adoption services",
+    "agency",
+    "authority",
+    "child abuse registry check",
+    "criminal record check",
+    "cross-cultural adoption",
+    "prior contact check"
+   ]
+  },
+  {
+   "context": "body",
+   "label": "5",
+   "subdivisions": 22,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "6",
+   "subdivisions": 18,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "7",
+   "subdivisions": 5,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "8",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "15",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "16",
+   "subdivisions": 16,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "18",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "21",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "22",
+   "subdivisions": 5,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "26",
+   "subdivisions": 3,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "27",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "31",
+   "subdivisions": 3,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "32",
+   "subdivisions": 9,
+   "definedTerms": []
+  }
+ ],
+ "sectionsFr": [
+  {
+   "context": "body",
+   "label": "1",
+   "subdivisions": 13,
+   "definedTerms": [
+    "Loi",
+    "adoption interculturelle",
+    "agence",
+    "document d'adoption",
+    "régie",
+    "relevé de vérification des contacts antérieurs",
+    "relevé de vérification du casier judiciaire",
+    "relevé de vérification du registre des mauvais traitements infligés aux enfants",
+    "services d'adoption"
+   ]
+  },
+  {
+   "context": "body",
+   "label": "5",
+   "subdivisions": 22,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "6",
+   "subdivisions": 18,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "7",
+   "subdivisions": 5,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "8",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "15",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "16",
+   "subdivisions": 15,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "18",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "21",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "22",
+   "subdivisions": 5,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "26",
+   "subdivisions": 3,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "27",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "31",
+   "subdivisions": 3,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "32",
+   "subdivisions": 9,
+   "definedTerms": []
+  }
+ ],
+ "referencesEn": [
+  {
+   "site": "body:1",
+   "kind": "internal",
+   "target": "17"
+  },
+  {
+   "site": "body:1",
+   "kind": "external",
+   "name": "The Child and Family Services Act"
+  },
+  {
+   "site": "body:5",
+   "kind": "external",
+   "name": "The Child and Family Services Act"
+  },
+  {
+   "site": "body:5",
+   "kind": "external",
+   "name": "The Adoption Act"
+  },
+  {
+   "site": "body:5",
+   "kind": "external",
+   "name": "The Adoption Act"
+  },
+  {
+   "site": "body:5",
+   "kind": "external",
+   "name": "The Adoption Act"
+  },
+  {
+   "site": "body:5",
+   "kind": "external",
+   "name": "The Adoption Act"
+  },
+  {
+   "site": "body:5",
+   "kind": "internal",
+   "target": "43"
+  },
+  {
+   "site": "body:6",
+   "kind": "external",
+   "name": "The Adoption Act"
+  },
+  {
+   "site": "body:6",
+   "kind": "external",
+   "name": "The Adoption Act"
+  },
+  {
+   "site": "body:6",
+   "kind": "external",
+   "name": "The Adoption Act"
+  },
+  {
+   "site": "body:6",
+   "kind": "external",
+   "name": "The Child and Family Services Act"
+  },
+  {
+   "site": "body:6",
+   "kind": "external",
+   "name": "The Adoption Act"
+  },
+  {
+   "site": "body:7",
+   "kind": "external",
+   "name": "The Adoption Act"
+  },
+  {
+   "site": "body:7",
+   "kind": "internal",
+   "target": "32"
+  },
+  {
+   "site": "body:8",
+   "kind": "external",
+   "name": "The Adoption Act"
+  },
+  {
+   "site": "body:15",
+   "kind": "external",
+   "name": "The Adoption Act"
+  },
+  {
+   "site": "body:16",
+   "kind": "external",
+   "name": "The Adoption Act"
+  },
+  {
+   "site": "body:16",
+   "kind": "internal",
+   "target": "32"
+  },
+  {
+   "site": "body:16",
+   "kind": "external",
+   "name": "The Adoption Act"
+  },
+  {
+   "site": "body:16",
+   "kind": "external",
+   "name": "The Adoption Act"
+  },
+  {
+   "site": "body:18",
+   "kind": "external",
+   "name": "The Adoption Act"
+  },
+  {
+   "site": "body:21",
+   "kind": "external",
+   "name": "The Adoption Act"
+  },
+  {
+   "site": "body:21",
+   "kind": "external",
+   "name": "The Adoption Act"
+  },
+  {
+   "site": "body:21",
+   "kind": "external",
+   "name": "The Adoption Act"
+  },
+  {
+   "site": "body:22",
+   "kind": "external",
+   "name": "The Adoption Act"
+  },
+  {
+   "site": "body:22",
+   "kind": "internal",
+   "target": "32"
+  },
+  {
+   "site": "body:22",
+   "kind": "external",
+   "name": "The Adoption Act"
+  },
+  {
+   "site": "body:26",
+   "kind": "external",
+   "name": "The Adoption Act"
+  },
+  {
+   "site": "body:26",
+   "kind": "external",
+   "name": "The Adoption Act"
+  },
+  {
+   "site": "body:27",
+   "kind": "external",
+   "name": "The Adoption Act"
+  },
+  {
+   "site": "body:31",
+   "kind": "external",
+   "name": "The Adoption Act"
+  },
+  {
+   "site": "body:32",
+   "kind": "external",
+   "name": "The Adoption Act"
+  },
+  {
+   "site": "body:32",
+   "kind": "external",
+   "name": "The Adoption Act"
+  }
+ ],
+ "referencesFr": [
+  {
+   "site": "body:1",
+   "kind": "internal",
+   "target": "17"
+  },
+  {
+   "site": "body:1",
+   "kind": "external",
+   "name": "Loi sur les services à l'enfant et à la famille"
+  },
+  {
+   "site": "body:5",
+   "kind": "external",
+   "name": "Loi sur les services à l'enfant et à la famille"
+  },
+  {
+   "site": "body:5",
+   "kind": "external",
+   "name": "Loi sur l'adoption"
+  },
+  {
+   "site": "body:5",
+   "kind": "external",
+   "name": "Loi sur l'adoption"
+  },
+  {
+   "site": "body:5",
+   "kind": "external",
+   "name": "Loi sur l'adoption"
+  },
+  {
+   "site": "body:5",
+   "kind": "external",
+   "name": "Loi sur l'adoption"
+  },
+  {
+   "site": "body:5",
+   "kind": "internal",
+   "target": "43"
+  },
+  {
+   "site": "body:6",
+   "kind": "external",
+   "name": "Loi sur l'adoption"
+  },
+  {
+   "site": "body:6",
+   "kind": "external",
+   "name": "Loi sur l'adoption"
+  },
+  {
+   "site": "body:6",
+   "kind": "external",
+   "name": "Loi sur l'adoption"
+  },
+  {
+   "site": "body:6",
+   "kind": "external",
+   "name": "Loi sur les services à l'enfant et à la famille"
+  },
+  {
+   "site": "body:6",
+   "kind": "external",
+   "name": "Loi sur l'adoption"
+  },
+  {
+   "site": "body:7",
+   "kind": "external",
+   "name": "Loi sur l'adoption"
+  },
+  {
+   "site": "body:7",
+   "kind": "internal",
+   "target": "32"
+  },
+  {
+   "site": "body:8",
+   "kind": "external",
+   "name": "Loi sur l'adoption"
+  },
+  {
+   "site": "body:15",
+   "kind": "external",
+   "name": "Loi sur l'adoption"
+  },
+  {
+   "site": "body:16",
+   "kind": "external",
+   "name": "Loi sur l'adoption"
+  },
+  {
+   "site": "body:16",
+   "kind": "internal",
+   "target": "32"
+  },
+  {
+   "site": "body:16",
+   "kind": "external",
+   "name": "Loi sur l'adoption"
+  },
+  {
+   "site": "body:16",
+   "kind": "external",
+   "name": "Loi sur l'adoption"
+  },
+  {
+   "site": "body:18",
+   "kind": "external",
+   "name": "Loi sur l'adoption"
+  },
+  {
+   "site": "body:21",
+   "kind": "external",
+   "name": "Loi sur l'adoption"
+  },
+  {
+   "site": "body:21",
+   "kind": "external",
+   "name": "Loi sur l'adoption"
+  },
+  {
+   "site": "body:21",
+   "kind": "external",
+   "name": "Loi sur l'adoption"
+  },
+  {
+   "site": "body:22",
+   "kind": "external",
+   "name": "Loi sur l'adoption"
+  },
+  {
+   "site": "body:22",
+   "kind": "internal",
+   "target": "32"
+  },
+  {
+   "site": "body:22",
+   "kind": "external",
+   "name": "Loi sur l'adoption"
+  },
+  {
+   "site": "body:26",
+   "kind": "external",
+   "name": "Loi sur l'adoption"
+  },
+  {
+   "site": "body:26",
+   "kind": "external",
+   "name": "Loi sur l'adoption"
+  },
+  {
+   "site": "body:27",
+   "kind": "external",
+   "name": "Loi sur l'adoption"
+  },
+  {
+   "site": "body:31",
+   "kind": "external",
+   "name": "Loi sur l'adoption"
+  },
+  {
+   "site": "body:32",
+   "kind": "external",
+   "name": "Loi sur l'adoption"
+  },
+  {
+   "site": "body:32",
+   "kind": "external",
+   "name": "Loi sur l'adoption"
+  }
+ ],
+ "notes": "Hand-written from the raw bilingual HTML. s.1(1) defines '\"Act\" means The Adoption Act' / '« Loi » La Loi sur l'adoption'. Every 'section N of the Act' / 'article N de la Loi' citation in the listed sections is therefore external to The Adoption Act (C.C.S.M. c. A2): never internal to this regulation and never a fault against it, even where the number also exists as a section of this regulation (ss.13, 22, 26, 31, 32, 33, 36 of the regulation all exist). Site by site (EN wording): s.1 def 'prior contact check' -> internal 17 ('clause 17(1)(i)', this regulation); s.1(3) -> external Child and Family Services Act 16 ('clause 16(1)(c) of The Child and Family Services Act'); s.5(1) -> external CFSA 16, external Adoption Act 120 ('subsection 120(1) of the Act'), external Adoption Act 22; s.5(1.2) -> external Adoption Act 120, 22; s.5(3) -> internal 43 ('documents referred to in section 43'); s.6 -> external Adoption Act 31, 26, 13 ('section 13 of the Act'), external CFSA 16, external Adoption Act 33 (the Indian Act (Canada) is named in s.6(a)(iii) with no provision number: not recorded; 'Part 4 of the Act' in s.6(h)/(h.1) has no section number: not recorded); s.7 -> external Adoption Act 120, internal 32 ('section 32 of this regulation'); s.8 -> external Adoption Act 22; s.15 -> external Adoption Act 36; s.16 -> external Adoption Act 120, internal 32, external Adoption Act 40 and 61 ('review under section 40 or 61 of the Act', a trailing-name list inside this same regulation; M.R. 21/99 is named in s.16(i) with no provision number: not recorded); s.18 -> external Adoption Act 71 ('subsection 71(1) of the Act'); s.21 -> external Adoption Act 38, 58, 72 ('section 38, 58 or 72 of the Act', trailing-name list); s.22 -> external Adoption Act 120, internal 32, external Adoption Act 102 ('subsection 102(1) of the Act'); s.26 -> external Adoption Act 56 twice ('clause 56(c) of the Act' in both (a) and (b)); s.27 -> external Adoption Act 33; s.31 -> external Adoption Act 104 ('subsection 104(2) of the Act'); s.32 -> external Adoption Act 120 ('clause 120(2)(a) of the Act'), external Adoption Act 13. French outcomes mirror the English site by site with the French instrument names. s.1(2) cites 'Part 3 of the Act' / 'la partie 3 de la Loi' with no section number: not recorded."
+}

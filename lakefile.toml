@@ -1,0 +1,6 @@
+name = "lean-manitoba-law"
+version = "0.1.0"
+defaultTargets = ["MbLaw"]
+
+[[lean_lib]]
+name = "MbLaw"

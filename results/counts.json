@@ -1,0 +1,39 @@
+{
+ "instruments": {
+  "en-acts": 517,
+  "fr-acts": 517,
+  "en-regs": 1095,
+  "fr-regs": 1095
+ },
+ "sections": 90713,
+ "groupIdentities": 372,
+ "ruleIdentities": 281,
+ "sectionsByLang": {
+  "en": 45362,
+  "fr": 45351
+ },
+ "subdivisions": 412157,
+ "internalRefs": 54619,
+ "externalRefs": 19406,
+ "defRefs": 506,
+ "tableRefs": {
+  "internal": 102,
+  "external": 189,
+  "defRefs": 3,
+  "total": 294
+ },
+ "faults": {
+  "internal": 645,
+  "external": 4727,
+  "defRefs": 186,
+  "duplicates": 13,
+  "externalBreakdown": {
+   "notInIndex": 4593,
+   "citedDocuments": 134
+  }
+ },
+ "excluded": [],
+ "notesExcluded": 40278,
+ "divergences": 964,
+ "shards": 44
+}

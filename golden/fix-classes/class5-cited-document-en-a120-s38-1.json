@@ -1,0 +1,42 @@
+{
+ "caseClass": "5. Cited document (court rules cited by rule number)",
+ "scope": "Complete for the citing provision s.38.1 in both languages.",
+ "group": "bilingual-statutes",
+ "alias": "statute/A120",
+ "instrument": "The Arbitration Act, C.C.S.M. c. A120",
+ "sourceDocument": "src-data/docs/acts/a120.php",
+ "citingProvision": "s. 38.1",
+ "verbatimTextEn": "38.1 A family arbitration award must use the standard clauses referred to in rule 70.31 of the Court of King's Bench Rules, with any necessary changes, and must include the following: (a)...(e)...",
+ "verbatimTextFr": "38.1 Pour les sentences arbitrales familiales, on utilise obligatoirement les clauses types mentionnées à la règle 70.31 des Règles de la Cour du Banc du Roi, avec les adaptations nécessaires; ...",
+ "sectionsEn": [
+  {
+   "context": "body",
+   "label": "38.1",
+   "subdivisions": 11,
+   "definedTerms": []
+  }
+ ],
+ "sectionsFr": [
+  {
+   "context": "body",
+   "label": "38.1",
+   "subdivisions": 11,
+   "definedTerms": []
+  }
+ ],
+ "referencesEn": [
+  {
+   "site": "body:38.1",
+   "kind": "external",
+   "name": "Court of King's Bench Rules"
+  }
+ ],
+ "referencesFr": [
+  {
+   "site": "body:38.1",
+   "kind": "external",
+   "name": "Règles de la Cour du Banc du Roi"
+  }
+ ],
+ "notes": "Hand-written from the raw bilingual HTML. The Court of King's Bench Rules are a separate document (court rules made under The Court of King's Bench Act), not part of the Arbitration Act: 'rule 70.31' is a citation of that document and must never be recorded as an internal reference of the host Act (the host Act has no section 70.31 in any case, and a reader that treated 'rule 70.31' as a host provision would manufacture a false fault). Recorded as one external record naming the cited document; the rule number 70.31 is part of the citation's identity and is stated here and in the verbatim text. The rest of s.38.1 contains no numbered citation ('the statutory provisions or rules under which the provisions of the award are granted' names nothing). Subdivisions: clauses (a)-(e) plus subclauses (c)(i)-(vi) = 11 indented blocks, both languages. The [NOTE] amendment credit under the section is excluded (see class7)."
+}

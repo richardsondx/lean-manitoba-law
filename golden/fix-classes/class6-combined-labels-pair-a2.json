@@ -1,0 +1,154 @@
+{
+ "caseClass": "6. Combined / ranged labels compared across languages (EN 'to' vs FR 'à')",
+ "scope": "Scoped pair case: complete for the citing provisions ss.107.8 and 119.4(1) of The Adoption Act in both languages, plus the pair expectation for those identities.",
+ "group": "bilingual-statutes",
+ "alias": "statute/A2",
+ "instrument": "The Adoption Act, C.C.S.M. c. A2",
+ "sourceDocument": "src-data/docs/acts/a002.php",
+ "sectionsEn": [
+  {
+   "context": "body",
+   "label": "107.8",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "119.4",
+   "subdivisions": 4,
+   "definedTerms": []
+  }
+ ],
+ "sectionsFr": [
+  {
+   "context": "body",
+   "label": "107.8",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "119.4",
+   "subdivisions": 4,
+   "definedTerms": []
+  }
+ ],
+ "referencesEn": [
+  {
+   "site": "body:107.8",
+   "kind": "internal",
+   "target": "107.1"
+  },
+  {
+   "site": "body:107.8",
+   "kind": "internal",
+   "target": "107.2"
+  },
+  {
+   "site": "body:107.8",
+   "kind": "internal",
+   "target": "107.3"
+  },
+  {
+   "site": "body:107.8",
+   "kind": "internal",
+   "target": "107.4"
+  },
+  {
+   "site": "body:107.8",
+   "kind": "internal",
+   "target": "107.5"
+  },
+  {
+   "site": "body:107.8",
+   "kind": "internal",
+   "target": "107.6"
+  },
+  {
+   "site": "body:107.8",
+   "kind": "internal",
+   "target": "107.7"
+  },
+  {
+   "site": "body:119.4",
+   "kind": "internal",
+   "target": "118"
+  },
+  {
+   "site": "body:119.4",
+   "kind": "internal",
+   "target": "118.1"
+  },
+  {
+   "site": "body:119.4",
+   "kind": "internal",
+   "target": "119"
+  },
+  {
+   "site": "body:119.4",
+   "kind": "internal",
+   "target": "119.1"
+  }
+ ],
+ "referencesFr": [
+  {
+   "site": "body:107.8",
+   "kind": "internal",
+   "target": "107.1"
+  },
+  {
+   "site": "body:107.8",
+   "kind": "internal",
+   "target": "107.2"
+  },
+  {
+   "site": "body:107.8",
+   "kind": "internal",
+   "target": "107.3"
+  },
+  {
+   "site": "body:107.8",
+   "kind": "internal",
+   "target": "107.4"
+  },
+  {
+   "site": "body:107.8",
+   "kind": "internal",
+   "target": "107.5"
+  },
+  {
+   "site": "body:107.8",
+   "kind": "internal",
+   "target": "107.6"
+  },
+  {
+   "site": "body:107.8",
+   "kind": "internal",
+   "target": "107.7"
+  },
+  {
+   "site": "body:119.4",
+   "kind": "internal",
+   "target": "118"
+  },
+  {
+   "site": "body:119.4",
+   "kind": "internal",
+   "target": "118.1"
+  },
+  {
+   "site": "body:119.4",
+   "kind": "internal",
+   "target": "119"
+  },
+  {
+   "site": "body:119.4",
+   "kind": "internal",
+   "target": "119.1"
+  }
+ ],
+ "pairExpectation": {
+  "differing": []
+ },
+ "notes": "Hand-written from the raw bilingual HTML (the cached a002.php; the same text as the fetcher's sample download). s.107.8 EN: 'entitled under sections 107.1 to 107.7'; FR: 'en vertu des articles 107.1 à 107.7'. s.119.4(1) EN: 'a search under sections 118 to 119.1'; FR: 'en vertu des articles 118 à 119.1'. Each range is split into its individual sections before any EN/FR comparison: 107.1, 107.2, 107.3, 107.4, 107.5, 107.6, 107.7 (all exist as sections of the Act) and 118, 118.1, 119, 119.1. After splitting, the two languages cite exactly the same internal targets at both sites, so the expected divergence for these provisions is zero; compared as whole strings ('107.1 to 107.7' vs '107.1 à 107.7') they would manufacture a false divergence, the federal combined-label bug. One internal record per section in the range, per the golden counting rule (every number in a list or range is its own citation). Related printed form in the same Act, recorded in class7: the NOTE row after s.130 is itself headed by a combined label, EN '131 to 134' / FR '131 à 134', for sections that no longer exist as sections."
+}

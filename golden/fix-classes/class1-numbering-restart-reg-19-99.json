@@ -1,0 +1,839 @@
+{
+ "caseClass": "1. Numbering restart (schedule parts restart at 1)",
+ "scope": "Complete for section identities in both languages and complete for Schedule A references. Body references are covered by class4-defined-name-reg-19-99.json at its listed sites.",
+ "group": "bilingual-regulations",
+ "alias": "regulation/19-99",
+ "instrument": "Adoption Regulation, M.R. 19/99 (enabling Act: The Adoption Act, C.C.S.M. c. A2)",
+ "sourceDocument": "src-data/docs/regs/019-99.php (read from the fetcher's sample download of the same URL before the regs cache landed)",
+ "sectionsEn": [
+  {
+   "context": "body",
+   "label": "1",
+   "subdivisions": 13,
+   "definedTerms": [
+    "Act",
+    "adoption record",
+    "adoption services",
+    "agency",
+    "authority",
+    "child abuse registry check",
+    "criminal record check",
+    "cross-cultural adoption",
+    "prior contact check"
+   ]
+  },
+  {
+   "context": "body",
+   "label": "2",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "3",
+   "subdivisions": 2,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "4",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "5",
+   "subdivisions": 22,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "6",
+   "subdivisions": 18,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "7",
+   "subdivisions": 5,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "8",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "9",
+   "subdivisions": 2,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "10",
+   "subdivisions": 5,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "11",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "12",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "13",
+   "subdivisions": 5,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "14",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "15",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "16",
+   "subdivisions": 16,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "17",
+   "subdivisions": 29,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "18",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "19",
+   "subdivisions": 4,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "20",
+   "subdivisions": 9,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "21",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "22",
+   "subdivisions": 5,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "23",
+   "subdivisions": 4,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "24",
+   "subdivisions": 2,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "25",
+   "subdivisions": 2,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "26",
+   "subdivisions": 3,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "27",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "28",
+   "subdivisions": 2,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "29",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "30",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "31",
+   "subdivisions": 3,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "32",
+   "subdivisions": 9,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "33",
+   "subdivisions": 2,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "34",
+   "subdivisions": 2,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "35",
+   "subdivisions": 4,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "36",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "37",
+   "subdivisions": 2,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "38",
+   "subdivisions": 3,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "39",
+   "subdivisions": 2,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "40",
+   "subdivisions": 2,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "41",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "42",
+   "subdivisions": 9,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "43",
+   "subdivisions": 4,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "44",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "45",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "46",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "47",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "48",
+   "subdivisions": 2,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "49",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "50",
+   "subdivisions": 8,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "51",
+   "subdivisions": 7,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "52",
+   "subdivisions": 4,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "53",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "54",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "55",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "56",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "57",
+   "subdivisions": 3,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "58",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "schA-p1",
+   "label": "1",
+   "subdivisions": 3,
+   "definedTerms": []
+  },
+  {
+   "context": "schA-p1",
+   "label": "2",
+   "subdivisions": 4,
+   "definedTerms": []
+  },
+  {
+   "context": "schA-p2",
+   "label": "1",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "schA-p2",
+   "label": "2",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "schA-p2",
+   "label": "3",
+   "subdivisions": 2,
+   "definedTerms": []
+  },
+  {
+   "context": "schA-p2",
+   "label": "4",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "schA-p2",
+   "label": "5",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "schA-p2",
+   "label": "6",
+   "subdivisions": 0,
+   "definedTerms": []
+  }
+ ],
+ "sectionsFr": [
+  {
+   "context": "body",
+   "label": "1",
+   "subdivisions": 13,
+   "definedTerms": [
+    "Loi",
+    "adoption interculturelle",
+    "agence",
+    "document d'adoption",
+    "régie",
+    "relevé de vérification des contacts antérieurs",
+    "relevé de vérification du casier judiciaire",
+    "relevé de vérification du registre des mauvais traitements infligés aux enfants",
+    "services d'adoption"
+   ]
+  },
+  {
+   "context": "body",
+   "label": "2",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "3",
+   "subdivisions": 2,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "4",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "5",
+   "subdivisions": 22,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "6",
+   "subdivisions": 18,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "7",
+   "subdivisions": 5,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "8",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "9",
+   "subdivisions": 2,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "10",
+   "subdivisions": 5,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "11",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "12",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "13",
+   "subdivisions": 5,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "14",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "15",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "16",
+   "subdivisions": 15,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "17",
+   "subdivisions": 29,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "18",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "19",
+   "subdivisions": 4,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "20",
+   "subdivisions": 7,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "21",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "22",
+   "subdivisions": 5,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "23",
+   "subdivisions": 4,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "24",
+   "subdivisions": 2,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "25",
+   "subdivisions": 2,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "26",
+   "subdivisions": 3,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "27",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "28",
+   "subdivisions": 2,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "29",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "30",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "31",
+   "subdivisions": 3,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "32",
+   "subdivisions": 9,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "33",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "34",
+   "subdivisions": 2,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "35",
+   "subdivisions": 4,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "36",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "37",
+   "subdivisions": 2,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "38",
+   "subdivisions": 3,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "39",
+   "subdivisions": 2,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "40",
+   "subdivisions": 2,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "41",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "42",
+   "subdivisions": 8,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "43",
+   "subdivisions": 4,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "44",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "45",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "46",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "47",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "48",
+   "subdivisions": 2,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "49",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "50",
+   "subdivisions": 8,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "51",
+   "subdivisions": 7,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "52",
+   "subdivisions": 4,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "53",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "54",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "55",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "56",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "57",
+   "subdivisions": 3,
+   "definedTerms": []
+  },
+  {
+   "context": "body",
+   "label": "58",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "schA-p1",
+   "label": "1",
+   "subdivisions": 3,
+   "definedTerms": []
+  },
+  {
+   "context": "schA-p1",
+   "label": "2",
+   "subdivisions": 4,
+   "definedTerms": []
+  },
+  {
+   "context": "schA-p2",
+   "label": "1",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "schA-p2",
+   "label": "2",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "schA-p2",
+   "label": "3",
+   "subdivisions": 2,
+   "definedTerms": []
+  },
+  {
+   "context": "schA-p2",
+   "label": "4",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "schA-p2",
+   "label": "5",
+   "subdivisions": 0,
+   "definedTerms": []
+  },
+  {
+   "context": "schA-p2",
+   "label": "6",
+   "subdivisions": 0,
+   "definedTerms": []
+  }
+ ],
+ "referencesEn": [
+  {
+   "site": "schA-p1:2",
+   "kind": "internal",
+   "target": "schA-p1:1"
+  }
+ ],
+ "referencesFr": [
+  {
+   "site": "schA-p1:2",
+   "kind": "internal",
+   "target": "schA-p1:1"
+  }
+ ],
+ "notes": "Hand-written from the raw bilingual HTML. Row ids in the source are the provision designators: body rows '1'..'58' plus subsection rows ('5(1.1)' etc.); schedule rows carry ids 'A_1', 'A_2' under each Part heading of Schedule A. Identity contexts as printed: 'body' (Parts 1-7 of the regulation do NOT restart numbering: sections run 1-58 continuously), 'schA-p1' (Schedule A Part 1: sections 1, 2), 'schA-p2' (Schedule A Part 2: sections 1-6, numbering restarts), 'schB' (Schedule B is a forms table: Form Number / Title of Form / Reference to section of Act; it has no section rows and adds no identities). The coordinator may rename contexts; the printed-structure statement is: Schedule A Part 1: 1, 2; Schedule A Part 2: 1, 2, 3, 4, 5, 6. Subdivisions counted by hand as indented clause blocks (p.ind1 / p.ind2) plus, in s.1, the 9 definition blocks (class def1); s.1 subdivisions 13 = 9 definitions + the 4 clauses (a), (a.1), (b), (c) inside the 'adoption record' definition. Schedule A references: Part 1 s.2 'expenses referred to in section 1' / 'frais que vise l'article 1' is internal to schA-p1:1 (same Part; it must NOT resolve to body:1 or to schA-p2:1). Part 2 s.1 cites 'Part 1 of this Schedule' with no section number: not recorded. Body provisions citing the schedules as wholes (s.35(4) 'Part 1 of Schedule A', s.41(2) 'Part 2 of Schedule A', s.55 'Forms set out in Schedule B') carry no section number: not recorded. EN/FR subdivision differences are real printed differences, verified by reading both columns: s.16 EN 16 blocks vs FR 15 (EN splits one clause into two blocks; both print clauses (a)-(m) plus (k)(i)-(ii)); s.20 EN 9 vs FR 7; s.42 EN 9 vs FR 8; s.33 EN 2 vs FR 0 (the French s.33(1) is rewritten as one sentence with no clause list, and it cites 'l'article 42' where the English list form does not change the reference set at that site). Defined terms are listed in each language's own alphabetical order in the source; the French s.1 order differs from the English order."
+}

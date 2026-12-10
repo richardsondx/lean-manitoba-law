@@ -1,0 +1,33 @@
+{
+ "caseClass": "7. Block attribution (amendment-credit notes, NOTE rows, reprinted schedule)",
+ "scope": "Scoped: the named blocks in M.R. 19/99, The Adoption Act (c. A2) and The Intercountry Adoption (Hague Convention) Act (c. A3), in both languages.",
+ "group": "mixed",
+ "alias": "multiple",
+ "cases": [
+  {
+   "instrument": "Adoption Regulation, M.R. 19/99",
+   "sourceDocument": "src-data/docs/regs/019-99.php (fetcher sample download)",
+   "finding": "Amendment credits print as <p class=\"note\"> blocks inside the section row, after the operative text: e.g. s.1(4) carries 'M.R. 202/2001; 182/2003; 127/2026' / 'R.M. 202/2001; 182/2003; 127/2026', s.5(3) carries 'M.R. 182/2003'. 55 note blocks were counted in the document.",
+   "expected": "A note block is not part of the host provision's text. Its numbers are amendment regulation numbers, not provision citations: no reference record of any kind is expected from a note block, and no internal or external record at the host site may be sourced from one. The operative references at ss.1 and 5 are those listed in class4-defined-name-reg-19-99.json, all of which sit outside the note blocks."
+  },
+  {
+   "instrument": "The Adoption Act, C.C.S.M. c. A2",
+   "sourceDocument": "src-data/docs/acts/a002.php",
+   "finding": "After s.130 the consolidation prints a single row headed EN '131 to 134' / FR '131 à 134' whose whole text is a NOTE: 'These sections made up Part 8 of the original Act and contained consequential amendments to other Acts, which amendments are now included in those Acts.'",
+   "expected": "Sections 131, 132, 133 and 134 do NOT exist as sections of the current consolidation and must not appear in its section identity list, in either language. The row is an editorial note block, not four sections and not a combined-label section. Any reference elsewhere in the Act to a section in 131-134 would be a genuine dangling reference, not a resolution to this row."
+  },
+  {
+   "instrument": "The Intercountry Adoption (Hague Convention) Act, C.C.S.M. c. A3",
+   "sourceDocument": "src-data/docs/acts/a003.php",
+   "finding": "The Act's body is ss.1-11. Its Schedule reprints the Hague Convention on Protection of Children and Co-operation in Respect of Intercountry Adoption as rows with ids 'S_1'..'S_48' (Articles 1-48), grouped under Chapter headings I-VII that are not rows with ids. s.9 of the body is itself only a NOTE row ('This section contained consequential amendments to The Child and Family Services Act which are now included in that Act.'), and a closing NOTE row records that S.M. 1995, c. 22 came into force by proclamation on April 1, 1997. Body s.5 cites 'Articles 15 to 21 of the Convention' (FR: 'les articles 15 à 21 de la Convention') and s.2 cites 'Article 45 of the Convention'.",
+   "expected": "The reprinted Articles are the Convention's provisions, not sections of the Act: they belong to a schedule context (printed structure: 'Schedule, Article 1..48'), never to the body context, and references inside the reprinted text (e.g. Article 3 citing Article 17, Article 31 citing Article 30, Article 41 citing Article 14) are references of the Convention, not of the host Act. The body's citations of the Convention (s.2 -> Article 45; s.5 -> Articles 15, 16, 17, 18, 19, 20, 21 after splitting the range) are external records naming the Convention, not internal records. s.9 stays a body section identity (it is a numbered section row) but its NOTE text carries no references."
+  },
+  {
+   "instrument": "searched, not found",
+   "sourceDocument": "all Acts cached at writing time (192 files, chapters A-C plus samples) and the HTA sample",
+   "finding": "No 'Amendments Not in Force' or 'Related Provisions' block, and no provision printed as not yet in force, was found in the Manitoba HTML consolidations searched. The scan looked for 'not in force', 'not yet in force', 'pas encore en vigueur' and 'non en vigueur' in every row of every cached Act: the only hit was an unrelated French sentence in The Condominium Act s.51(2) ('après l'enregistrement'). Manitoba consolidations appear to fold amendments in and mark history only through the note credits and NOTE rows above; unproclaimed Acts print a 'comes into force on a day fixed by proclamation' section (e.g. A2 s.136, A3 s.11) with no separate not-in-force block.",
+   "expected": "Negative finding: there is no Manitoba analog of the federal 'Amendments Not in Force' block in this source. The block-attribution risks that DO exist are the note credits, the NOTE rows, and reprinted schedules, covered by the three cases above."
+  }
+ ],
+ "notes": "Hand-written from the raw bilingual HTML of the three instruments. Manitoba's amendment history lives in <p class=\"note\"> credits inside section rows (M.R./R.M. numbers) and in standalone NOTE rows; neither is operative text of the host instrument."
+}

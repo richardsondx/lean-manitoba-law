@@ -1,0 +1,62 @@
+{
+ "caseClass": "2. Trailing-name multi-section list (name scope across a list)",
+ "scope": "Complete for the citing section s.226 in both languages.",
+ "group": "bilingual-statutes",
+ "alias": "statute/C170",
+ "instrument": "The Condominium Act, C.C.S.M. c. C170",
+ "sourceDocument": "src-data/docs/acts/c170.php",
+ "citingProvision": "s. 226(4)",
+ "verbatimTextEn": "226(4) An investigator appointed by the court has the powers given under sections 88, 89 and 93 of The Manitoba Evidence Act.",
+ "verbatimTextFr": "226(4) L'inspecteur nommé par le tribunal a les pouvoirs prévus aux articles 88, 89 et 93 de la Loi sur la preuve au Manitoba.",
+ "sectionsEn": [
+  {
+   "context": "body",
+   "label": "226",
+   "subdivisions": 9,
+   "definedTerms": []
+  }
+ ],
+ "sectionsFr": [
+  {
+   "context": "body",
+   "label": "226",
+   "subdivisions": 9,
+   "definedTerms": []
+  }
+ ],
+ "referencesEn": [
+  {
+   "site": "body:226",
+   "kind": "external",
+   "name": "The Manitoba Evidence Act"
+  },
+  {
+   "site": "body:226",
+   "kind": "external",
+   "name": "The Manitoba Evidence Act"
+  },
+  {
+   "site": "body:226",
+   "kind": "external",
+   "name": "The Manitoba Evidence Act"
+  }
+ ],
+ "referencesFr": [
+  {
+   "site": "body:226",
+   "kind": "external",
+   "name": "Loi sur la preuve au Manitoba"
+  },
+  {
+   "site": "body:226",
+   "kind": "external",
+   "name": "Loi sur la preuve au Manitoba"
+  },
+  {
+   "site": "body:226",
+   "kind": "external",
+   "name": "Loi sur la preuve au Manitoba"
+  }
+ ],
+ "notes": "Hand-written from the raw bilingual HTML. The three numbers (88, 89, 93) are sections of The Manitoba Evidence Act, named at the end of the list; none is a reference to the Condominium Act itself, so no internal record at body:226 is expected for this provision. This is a live fault trap: the Condominium Act DOES have its own sections 88, 89 and 93, so a reader that drops the trailing name manufactures three false internal resolutions. One external record per number in the list (every number in a list is its own citation), hence three identical rows per language. The rest of s.226: s.226(2) has 9 clause blocks (the subdivision count); s.226(3) 'clause (2)(b)' carries no section number and is not recorded, so the section's numbered reference list is complete at these three rows in each language."
+}
