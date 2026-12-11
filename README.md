@@ -553,16 +553,15 @@ check at `tools/check-golden.py`.
 
 ## Branding
 
-- [assets/banner.svg](assets/banner.svg): a clean text
-  banner. The Flag of Manitoba on Wikimedia Commons
-  (File:Flag of Manitoba.svg) is public domain (released by
-  its author, James Leigh), but the file itself could not
-  be retrieved during this build, so no flag is drawn here
-  and none was invented; the banner carries a comment
-  recording this, and the Commons file can be dropped into
-  assets/ later.
+- [assets/flag.svg](assets/flag.svg): the flag of Manitoba
+  at its 1:2 proportions (source: Wikimedia Commons,
+  File:Flag of Manitoba.svg, public domain, released by
+  its author, James Leigh)
+- [assets/banner.svg](assets/banner.svg) and
+  [assets/banner.png](assets/banner.png): the social banner,
+  1280 by 640, the flag beside a clean text wordmark
 - [assets/favicon.svg](assets/favicon.svg): the small mark,
-  a text monogram.
+  the flag itself
 
 ## License
 
