@@ -1,0 +1,312 @@
+[
+  {
+    "id": "mb-c221",
+    "revision": "e8d44477e4a0c51dfd4c1f9ede213bd60588a3d8",
+    "instrument": "C221",
+    "sections": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "fr": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ]
+    },
+    "estimatedRules": null,
+    "definitionClosure": null,
+    "status": "needs-reading",
+    "evidence": {
+      "en": "Gen/en-acts-02.lean",
+      "fr": "Gen/fr-acts-02.lean"
+    }
+  },
+  {
+    "id": "mb-o8",
+    "revision": "e8d44477e4a0c51dfd4c1f9ede213bd60588a3d8",
+    "instrument": "O8",
+    "sections": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "9.1",
+        "10"
+      ],
+      "fr": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "9.1",
+        "10"
+      ]
+    },
+    "estimatedRules": null,
+    "definitionClosure": null,
+    "status": "needs-reading",
+    "evidence": {
+      "en": "Gen/en-acts-08.lean",
+      "fr": "Gen/fr-acts-08.lean"
+    }
+  },
+  {
+    "id": "mb-4-2021",
+    "revision": "e8d44477e4a0c51dfd4c1f9ede213bd60588a3d8",
+    "instrument": "4/2021",
+    "sections": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "fr": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "estimatedRules": null,
+    "definitionClosure": null,
+    "status": "needs-reading",
+    "evidence": {
+      "en": "Gen/en-regs-01.lean",
+      "fr": "Gen/fr-regs-01.lean"
+    }
+  },
+  {
+    "id": "mb-73-2010",
+    "revision": "e8d44477e4a0c51dfd4c1f9ede213bd60588a3d8",
+    "instrument": "73/2010",
+    "sections": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "fr": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    "estimatedRules": null,
+    "definitionClosure": null,
+    "status": "needs-reading",
+    "evidence": {
+      "en": "Gen/en-regs-03.lean",
+      "fr": "Gen/fr-regs-03.lean"
+    }
+  },
+  {
+    "id": "mb-78-2023",
+    "revision": "e8d44477e4a0c51dfd4c1f9ede213bd60588a3d8",
+    "instrument": "78/2023",
+    "sections": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "fr": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    "estimatedRules": null,
+    "definitionClosure": null,
+    "status": "needs-reading",
+    "evidence": {
+      "en": "Gen/en-regs-04.lean",
+      "fr": "Gen/fr-regs-04.lean"
+    }
+  },
+  {
+    "id": "mb-79-2023",
+    "revision": "e8d44477e4a0c51dfd4c1f9ede213bd60588a3d8",
+    "instrument": "79/2023",
+    "sections": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "fr": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "estimatedRules": null,
+    "definitionClosure": null,
+    "status": "needs-reading",
+    "evidence": {
+      "en": "Gen/en-regs-04.lean",
+      "fr": "Gen/fr-regs-04.lean"
+    }
+  },
+  {
+    "id": "mb-80-2023",
+    "revision": "e8d44477e4a0c51dfd4c1f9ede213bd60588a3d8",
+    "instrument": "80/2023",
+    "sections": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "fr": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "estimatedRules": null,
+    "definitionClosure": null,
+    "status": "needs-reading",
+    "evidence": {
+      "en": "Gen/en-regs-04.lean",
+      "fr": "Gen/fr-regs-04.lean"
+    }
+  },
+  {
+    "id": "mb-82-2023",
+    "revision": "e8d44477e4a0c51dfd4c1f9ede213bd60588a3d8",
+    "instrument": "82/2023",
+    "sections": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "fr": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    "estimatedRules": null,
+    "definitionClosure": null,
+    "status": "needs-reading",
+    "evidence": {
+      "en": "Gen/en-regs-04.lean",
+      "fr": "Gen/fr-regs-04.lean"
+    }
+  },
+  {
+    "id": "mb-121-2013",
+    "revision": "e8d44477e4a0c51dfd4c1f9ede213bd60588a3d8",
+    "instrument": "121/2013",
+    "sections": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "fr": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    },
+    "estimatedRules": null,
+    "definitionClosure": null,
+    "status": "needs-reading",
+    "evidence": {
+      "en": "Gen/en-regs-05.lean",
+      "fr": "Gen/fr-regs-05.lean"
+    }
+  },
+  {
+    "id": "mb-208-2014",
+    "revision": "e8d44477e4a0c51dfd4c1f9ede213bd60588a3d8",
+    "instrument": "208/2014",
+    "sections": {
+      "en": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "4.1",
+        "5"
+      ],
+      "fr": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "4.1",
+        "5"
+      ]
+    },
+    "estimatedRules": null,
+    "definitionClosure": null,
+    "status": "needs-reading",
+    "evidence": {
+      "en": "Gen/en-regs-08.lean",
+      "fr": "Gen/fr-regs-08.lean"
+    }
+  }
+]
