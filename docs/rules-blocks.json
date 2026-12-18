@@ -1,0 +1,18 @@
+[
+  {
+    "id": "mb-pair-a7",
+    "slug": "manitoba",
+    "repo": "lean-manitoba-law",
+    "code": "A7",
+    "title": "The Age of Majority Act · s. 1",
+    "anchor": "body:1",
+    "languages": [
+      "en",
+      "fr"
+    ],
+    "file": "golden/pair-a7.json",
+    "sha256": "95f94b00335b115ce82b59a8c3dcfa373a8f35e26d64de9b0d0692c2c86fee0d",
+    "revision": "e8d44477e4a0c51dfd4c1f9ede213bd60588a3d8",
+    "review": "Pair section IDs once, exclude notes and test both languages against independent cases."
+  }
+]
