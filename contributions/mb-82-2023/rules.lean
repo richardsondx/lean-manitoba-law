@@ -318,4 +318,21 @@ abbrev assessedException (residents : Nat) (authorityDeemedUnnecessary assessmen
   sprinklerException residents authorityDeemedUnnecessary assessmentDone
     completedApprovedTraining (actsFor = assessmentPrincipal authorization)
 
+
+-- NFC 2020 Division B 2.8.3.2., with Sch. 2(9).
+-- Interval findings concern the same drill series. Month counts are calendar
+-- months, and the school counts concern each school year and month.
+def drillFrequencyDuty (laboratory dayCare groupB homeType school children
+    nbcHighBuildingScope withinThreeMonths withinTwelveMonths withinTwoMonths
+    eachMonth principalFindsPracticable eachSchoolMonth : Prop)
+    (schoolYearTotal : Nat) : Prop :=
+  (laboratory → withinThreeMonths) ∧
+  (¬ laboratory →
+    ((dayCare ∨ groupB ∨ homeType → eachMonth) ∧
+     (school ∧ children → 10 ≤ schoolYearTotal ∧
+       (principalFindsPracticable → eachSchoolMonth)) ∧
+     (nbcHighBuildingScope → withinTwoMonths) ∧
+     (¬ (dayCare ∨ groupB ∨ homeType ∨ (school ∧ children) ∨ nbcHighBuildingScope) →
+        withinTwelveMonths)))
+
 end Manitoba.mb_82_2023
