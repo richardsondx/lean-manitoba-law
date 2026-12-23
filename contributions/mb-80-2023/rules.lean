@@ -210,4 +210,8 @@ def nonPotableGeneralDuty (designedPerSubsection goodPractice ordinaryAllowedUse
 def nonPotablePressureDuty (maximumPossibleKPa : Nat) (reducingValveLimitsTo550 : Prop) : Prop :=
   550 < maximumPossibleKPa → reducingValveLimitsTo550
 
+-- Boundary cases for the source predicates.
+example : adopted 2020 False := by simp [adopted]
+example : ¬ adopted 2020 True := by simp [adopted]
+
 end Manitoba.mb_80_2023
