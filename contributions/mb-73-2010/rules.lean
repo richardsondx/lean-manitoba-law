@@ -59,4 +59,8 @@ def inForce (date : Nat) : Bool := decide (20100630 ≤ date)
 def priorRegulationRepealed (number year date : Nat) : Bool :=
   number == 148 && year == 1993 && inForce date
 
+-- Boundary cases for the source predicates.
+example : depositRateBasisPoints = 50 := rfl
+example : ¬ interestEligible .s154_1_para5_a true false [] := by simp [interestEligible]
+
 end Manitoba.mb_73_2010
