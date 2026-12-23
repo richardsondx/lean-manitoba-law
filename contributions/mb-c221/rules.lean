@@ -101,4 +101,8 @@ def reportPeriodEn (progressAndActivitiesInPreviousYear : Bool) : Bool :=
 def reportPeriodFr (progressAndActivitiesInPreviousFiscalExercise : Bool) : Bool :=
   progressAndActivitiesInPreviousFiscalExercise
 
+-- Boundary cases for the source predicates.
+example : developDue 12 False := by simp [developDue]
+example : ¬ publicationMet True True True False := by simp [publicationMet]
+
 end Manitoba.mb_c221
