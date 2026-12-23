@@ -122,4 +122,8 @@ def permittedUnder4 (clauseA clauseB subsection2Exclusion clauseBVisibility : Pr
 def permittedCheck (a b excluded visible : Bool) : Bool :=
   (a && !excluded) || (b && visible)
 
+-- Boundary cases for the source predicates.
+example : permittedCheck false false false true = false := rfl
+example : permittedCheck true false false false = true := rfl
+
 end Manitoba.mb_121_2013
