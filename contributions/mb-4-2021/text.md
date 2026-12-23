@@ -7,7 +7,7 @@ The HTML is an unofficial consolidation. Consult the official version for legal 
 
 ## Scope and observations
 
-Sections 1–4. Section 2 lists post-disaster buildings and buildings meeting area, height or occupancy criteria. Section 3 specifies training or experience for a possible municipal exemption under the Act. Section 4 repeals the former regulation.
+Sections 1–4. Section 2 lists post-disaster buildings and buildings meeting area, height or occupancy criteria. Section 3 permits a municipal exemption only where inspection and permit authority is assigned to individuals who completed a director-offered or recognized program, or who have both training and experience appropriate in the director’s opinion. Section 4 repeals the former regulation.
 
 The English and French columns are separate language records on the same page. Amendment notes and table-of-contents entries are outside operative text. The registered source scope and generated structural records remain the reference for section identities. The incorporated national codes, where applicable, require their own version-specific reading for substantive application.
 
