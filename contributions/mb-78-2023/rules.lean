@@ -475,4 +475,8 @@ def agriculturalPartTwo (use : MajorOccupancyClass) (areaM2 storeys : Nat) : Pro
   ((use = .g1 ∨ use = .g2 ∨ use = .g3 ∨ use = .g4) ∧
     largeBuilding areaM2 storeys)
 
+-- Boundary cases for the source predicates.
+example : adopts2020 2020 False := by simp [adopts2020]
+example : ¬ adopts2020 2020 True := by simp [adopts2020]
+
 end Manitoba.mb_78_2023
