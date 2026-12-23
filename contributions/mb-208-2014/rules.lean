@@ -92,4 +92,8 @@ def commissionerInspectionMet (crownOwned hydroOwned inspectedByCommissioner
 -- s. 5 names the prior regulation repealed by this regulation.
 def repeals (number year : Nat) : Bool := number == 73 && year == 2007
 
+-- Boundary cases for the source predicates.
+example : intervalMonths .hospital = 12 ∧ intervalMonths .hotelOrMotel = 36 := by decide
+example : inspectionStart 10 (some 8) = 10 ∧ inspectionStart 8 (some 10) = 10 := by decide
+
 end Manitoba.mb_208_2014
