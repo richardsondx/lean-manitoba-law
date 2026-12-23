@@ -177,4 +177,8 @@ def preservedUnder6_4En (isLandlord dutyOtherwiseImposed : Bool) : Bool :=
 def preservedUnder6_4Fr (isOwner dutyOtherwiseImposed : Bool) : Bool :=
   isOwner && dutyOtherwiseImposed
 
+-- Boundary cases for the source predicates.
+example : variationMeansEn false false true = true := rfl
+example : causeInTime 19830930 = false := by decide
+
 end Manitoba.mb_o8
