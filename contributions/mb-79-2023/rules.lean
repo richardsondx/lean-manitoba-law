@@ -146,4 +146,8 @@ def motorizedLeakageDuty (requiredMotorized testedBothStandards : Prop)
     (leakageAt250Pa : Nat) : Prop :=
   requiredMotorized → testedBothStandards ∧ leakageAt250Pa ≤ 15000
 
+-- Boundary cases for the source predicates.
+example : adopted 2020 False := by simp [adopted]
+example : ¬ adopted 2020 True := by simp [adopted]
+
 end Manitoba.mb_79_2023
