@@ -45,4 +45,8 @@ def exemptUnderGrant (eligible : Prop) (municipalGrantUnder5_2 : Prop) : Prop :=
 -- s. 4. Identity of the regulation expressly repealed.
 def repeals (number year : Nat) : Bool := number == 48 && year == 2010
 
+-- Boundary cases for the source predicates.
+example : designatedBuilding false ⟨600,0⟩ 3 [.groupB4] = false := rfl
+example : designatedBuilding false ⟨6001,9⟩ 3 [.other] = true := rfl
+
 end Manitoba.mb_4_2021
